@@ -1,10 +1,10 @@
 
 
-Loan Default Prediction Using Machine Learning: A Stream-lit Web Application for Financial Risk Management
-. Executive Summary
-The risk of loan default is a significant challenge for financial institutions, with far-reaching consequences for both lenders and borrowers. The primary goal of this project is to develop a Loan Default Prediction Web Application utilizing machine learning techniques, hosted via Stream-lit, to predict the likelihood of loan default based on historical borrower data. By leveraging classification models, this application assists financial institutions in making informed, data-driven decisions to minimize risk, reduce financial losses, and offer personalized credit terms.
-This report provides a detailed analysis of the data processing, model development, evaluation, and deployment of the web application, highlighting the application’s potential to enhance financial decision-making processes.
+Title: Loan Default Prediction Using Machine Learning: 
+subtitle:  A Stream-lit Web Application for Financial Risk Management
 
+. Executive Summary
+The risk of loan default is a significant challenge for financial institutions, with far-reaching consequences for both lenders and borrowers. The primary goal of this project is to develop a Loan Default Prediction Web Application utilizing machine learning techniques, hosted via Stream-lit, to predict the likelihood of loan default based on historical borrower data. 
 
 
 
@@ -12,5 +12,6 @@ This report provides a detailed analysis of the data processing, model developme
 2.1 Background
 Loan defaults represent a serious issue for financial institutions, leading to significant monetary losses. Early identification of high-risk borrowers is crucial for mitigating these risks. Traditional methods often rely on simplistic criteria, which can fail to capture the complexity of borrower profiles. With the advent of machine learning, predictive analytics now allows for a more comprehensive assessment of borrower risk.
 Machine learning offers the ability to automatically detect patterns in large datasets, enabling the creation of predictive models that can forecast loan defaults with higher accuracy. In this project, we utilize data from a Kaggle dataset to develop a Stream-lit web application that leverages machine learning models to predict loan defaults.	
+
 2.2   Purpose
 This report presents the development process of an interactive web application that incorporates machine learning models to predict the likelihood of loan defaults. The application is designed to assist lenders in making more accurate and efficient lending decisions, 
