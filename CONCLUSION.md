@@ -10,4 +10,4 @@ Creating a loan application form
 
 predicting the outcome 
 <img width="1008" height="515" alt="eva 9" src="https://github.com/user-attachments/assets/c001e7b6-8576-4b03-8c4a-84cefb7951d1" />
-THIS SHOWED A 60.6´8% THAT CUSTOMERS WILL DEFAULT ON A LOAN 
+THIS SHOWED A 68.0% THAT CUSTOMERS WILL DEFAULT ON A LOAN 
